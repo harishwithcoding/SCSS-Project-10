@@ -1,0 +1,89 @@
+@import "button";
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html, body{
+    width: 100%;
+    height: 100%;
+}
+
+
+main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    section{
+        margin:  10px;
+        height: 98%;
+        flex-grow: 1;
+        background-position: center;
+        background-size: cover;
+        transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+        cursor: pointer;
+        border-radius: 20px;
+        display: flex;
+        justify-content: center;
+        align-items: flex-end;
+        
+        button {
+            margin-bottom: 50px;
+            transition: all 0.3s ease;
+        }
+
+        button:hover{
+            transform: scale(1.2);
+        }
+        
+        .iron{
+            @include button-style(#8c040c, white, 18px)
+
+        }
+        .spidy{
+            @include button-style(#2a4360, white, 18px)
+
+        }
+        .thor{
+            @include button-style(#191C21, white, 18px)
+
+        }
+        .wolv{
+            @include button-style(#B67243, white, 18px)
+
+        }
+        .gost{
+            @include button-style(#000A23, white, 18px)
+
+        }
+    }
+
+    section:hover{
+        flex-grow: 2;
+    }
+
+    section:nth-child(1){
+        background-image: url('./irnmn.jpg');
+    }
+
+    section:nth-child(2){
+        background-image: url('./spidy.jpg');
+    }
+
+    section:nth-child(3){
+        background-image: url('./thor.jpg');
+    }
+
+    section:nth-child(4){
+        background-image: url('./wolv.jpg');
+    }
+
+    section:nth-child(5){
+        background-image: url('./gost.jpg');
+    }
+
+}

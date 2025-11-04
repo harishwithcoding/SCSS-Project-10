@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+main section {
+  margin: 10px;
+  height: 98%;
+  flex-grow: 1;
+  background-position: center;
+  background-size: cover;
+  transition: all 0.5s cubic-bezier(0.19, 1, 0.22, 1);
+  cursor: pointer;
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+main section button {
+  margin-bottom: 50px;
+  transition: all 0.3s ease;
+}
+main section button:hover {
+  transform: scale(1.2);
+}
+main section .iron {
+  padding: 10px 20px;
+  background-color: #8c040c;
+  color: white;
+  font-size: 18px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+main section .spidy {
+  padding: 10px 20px;
+  background-color: #2a4360;
+  color: white;
+  font-size: 18px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+main section .thor {
+  padding: 10px 20px;
+  background-color: #191C21;
+  color: white;
+  font-size: 18px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+main section .wolv {
+  padding: 10px 20px;
+  background-color: #B67243;
+  color: white;
+  font-size: 18px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+main section .gost {
+  padding: 10px 20px;
+  background-color: #000A23;
+  color: white;
+  font-size: 18px;
+  border-radius: 50px;
+  cursor: pointer;
+  border: none;
+  outline: none;
+}
+main section:hover {
+  flex-grow: 2;
+}
+main section:nth-child(1) {
+  background-image: url("./irnmn.jpg");
+}
+main section:nth-child(2) {
+  background-image: url("./spidy.jpg");
+}
+main section:nth-child(3) {
+  background-image: url("./thor.jpg");
+}
+main section:nth-child(4) {
+  background-image: url("./wolv.jpg");
+}
+main section:nth-child(5) {
+  background-image: url("./gost.jpg");
+}/*# sourceMappingURL=style.css.map */
